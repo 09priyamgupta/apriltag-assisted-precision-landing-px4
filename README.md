@@ -34,6 +34,7 @@ Out of Scope:
 
 ## Block Diagram (System Architecture)
 
+
 <div align="center">
 
 ```mermaid
@@ -660,3 +661,8 @@ To reproduce results:
 
 ## License
 MIT
+
+---
+
+## Author
+Priyam Gupta
